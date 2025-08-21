@@ -1,0 +1,24 @@
+# --- Python Specific ---
+# Byte-compiled / optimized / dependency files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+landmark_detection_venv/
+.venv/
+env/
+venv/
+
+.DS_Store
+.vscode/
+.env
